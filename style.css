@@ -1,0 +1,26 @@
+.card{
+    background-color: rgb(0, 179, 255);
+    font-weight: bold;
+    font-size: 1rem;
+    border: solid 5px rgb(0, 200, 255);
+    padding: 5px;
+    box-shadow: 5px 5px 15px;
+}
+.card:hover{
+    transform: scale(1.05);
+    transition: all 0.5s ease-in-out;
+    border-color: aqua;
+    background-color: aqua;
+}
+.card img{
+    border-radius: 10px;
+}
+.card a:hover{
+    background-color: rgb(0, 64, 255);
+    transition: all 0.5s ease-in-out;
+}
+#cards{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
